@@ -1,0 +1,8 @@
+QueueTest.BasicOperations 1 0.0076589
+QueueTest.Iterator 1 0.0078096
+QueueTest.ComplexType 1 0.00915
+QueueTest.Exceptions 1 0.0073404
+MemoryResourceTest.Allocation 1 0.0077165
+MemoryResourceTest.Reuse 1 0.0072174
+MemoryResourceTest.OutOfMemory 1 0.0073605
+---

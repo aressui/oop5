@@ -1,0 +1,185 @@
+Start testing: Nov 24 01:13 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/7 Testing: QueueTest.BasicOperations
+1/7 Test: QueueTest.BasicOperations
+Command: "C:/Users/Alyona/2kurs/oop/5/build/lab5_tests.exe" "--gtest_filter=QueueTest.BasicOperations" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Alyona/2kurs/oop/5/build
+"QueueTest.BasicOperations" start time: Nov 24 01:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = QueueTest.BasicOperations
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueueTest
+[ RUN      ] QueueTest.BasicOperations
+[       OK ] QueueTest.BasicOperations (0 ms)
+[----------] 1 test from QueueTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueueTest.BasicOperations" end time: Nov 24 01:13 RTZ 2 (çèìà)
+"QueueTest.BasicOperations" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/7 Testing: QueueTest.Iterator
+2/7 Test: QueueTest.Iterator
+Command: "C:/Users/Alyona/2kurs/oop/5/build/lab5_tests.exe" "--gtest_filter=QueueTest.Iterator" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Alyona/2kurs/oop/5/build
+"QueueTest.Iterator" start time: Nov 24 01:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = QueueTest.Iterator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueueTest
+[ RUN      ] QueueTest.Iterator
+[       OK ] QueueTest.Iterator (0 ms)
+[----------] 1 test from QueueTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueueTest.Iterator" end time: Nov 24 01:13 RTZ 2 (çèìà)
+"QueueTest.Iterator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/7 Testing: QueueTest.ComplexType
+3/7 Test: QueueTest.ComplexType
+Command: "C:/Users/Alyona/2kurs/oop/5/build/lab5_tests.exe" "--gtest_filter=QueueTest.ComplexType" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Alyona/2kurs/oop/5/build
+"QueueTest.ComplexType" start time: Nov 24 01:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = QueueTest.ComplexType
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueueTest
+[ RUN      ] QueueTest.ComplexType
+[       OK ] QueueTest.ComplexType (0 ms)
+[----------] 1 test from QueueTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueueTest.ComplexType" end time: Nov 24 01:13 RTZ 2 (çèìà)
+"QueueTest.ComplexType" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/7 Testing: QueueTest.Exceptions
+4/7 Test: QueueTest.Exceptions
+Command: "C:/Users/Alyona/2kurs/oop/5/build/lab5_tests.exe" "--gtest_filter=QueueTest.Exceptions" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Alyona/2kurs/oop/5/build
+"QueueTest.Exceptions" start time: Nov 24 01:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = QueueTest.Exceptions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueueTest
+[ RUN      ] QueueTest.Exceptions
+[       OK ] QueueTest.Exceptions (0 ms)
+[----------] 1 test from QueueTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueueTest.Exceptions" end time: Nov 24 01:13 RTZ 2 (çèìà)
+"QueueTest.Exceptions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/7 Testing: MemoryResourceTest.Allocation
+5/7 Test: MemoryResourceTest.Allocation
+Command: "C:/Users/Alyona/2kurs/oop/5/build/lab5_tests.exe" "--gtest_filter=MemoryResourceTest.Allocation" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Alyona/2kurs/oop/5/build
+"MemoryResourceTest.Allocation" start time: Nov 24 01:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = MemoryResourceTest.Allocation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MemoryResourceTest
+[ RUN      ] MemoryResourceTest.Allocation
+[       OK ] MemoryResourceTest.Allocation (0 ms)
+[----------] 1 test from MemoryResourceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MemoryResourceTest.Allocation" end time: Nov 24 01:13 RTZ 2 (çèìà)
+"MemoryResourceTest.Allocation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/7 Testing: MemoryResourceTest.Reuse
+6/7 Test: MemoryResourceTest.Reuse
+Command: "C:/Users/Alyona/2kurs/oop/5/build/lab5_tests.exe" "--gtest_filter=MemoryResourceTest.Reuse" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Alyona/2kurs/oop/5/build
+"MemoryResourceTest.Reuse" start time: Nov 24 01:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = MemoryResourceTest.Reuse
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MemoryResourceTest
+[ RUN      ] MemoryResourceTest.Reuse
+[       OK ] MemoryResourceTest.Reuse (0 ms)
+[----------] 1 test from MemoryResourceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MemoryResourceTest.Reuse" end time: Nov 24 01:13 RTZ 2 (çèìà)
+"MemoryResourceTest.Reuse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/7 Testing: MemoryResourceTest.OutOfMemory
+7/7 Test: MemoryResourceTest.OutOfMemory
+Command: "C:/Users/Alyona/2kurs/oop/5/build/lab5_tests.exe" "--gtest_filter=MemoryResourceTest.OutOfMemory" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Alyona/2kurs/oop/5/build
+"MemoryResourceTest.OutOfMemory" start time: Nov 24 01:13 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = MemoryResourceTest.OutOfMemory
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MemoryResourceTest
+[ RUN      ] MemoryResourceTest.OutOfMemory
+[       OK ] MemoryResourceTest.OutOfMemory (0 ms)
+[----------] 1 test from MemoryResourceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MemoryResourceTest.OutOfMemory" end time: Nov 24 01:13 RTZ 2 (çèìà)
+"MemoryResourceTest.OutOfMemory" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 24 01:13 RTZ 2 (çèìà)

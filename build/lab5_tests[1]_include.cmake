@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Alyona/2kurs/oop/5/build/lab5_tests[1]_tests.cmake")
+  include("C:/Users/Alyona/2kurs/oop/5/build/lab5_tests[1]_tests.cmake")
+else()
+  add_test(lab5_tests_NOT_BUILT lab5_tests_NOT_BUILT)
+endif()
